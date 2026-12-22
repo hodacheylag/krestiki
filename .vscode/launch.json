@@ -1,0 +1,38 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "debug.js (ЛР4)",
+            "program": "${workspaceFolder}/debug.js",
+            "cwd": "${workspaceFolder}",
+            "console": "internalConsole",
+            "skipFiles": [
+                "<node_internals>/**"
+            ]
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "debug-lab5-win.js (ЛР5)",
+            "program": "${workspaceFolder}/debug-lab5-win.js",
+            "cwd": "${workspaceFolder}",
+            "console": "internalConsole",
+            "skipFiles": [
+                "<node_internals>/**"
+            ]
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "debug-lab5-nowin.js (ЛР5)",
+            "program": "${workspaceFolder}/debug-lab5-nowin.js",
+            "cwd": "${workspaceFolder}",
+            "console": "internalConsole",
+            "skipFiles": [
+                "<node_internals>/**"
+            ]
+        }
+    ]
+}
